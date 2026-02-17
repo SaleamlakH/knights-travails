@@ -1,0 +1,23 @@
+{
+  "name": "knights-travails",
+  "version": "1.0.0",
+  "description": "Solves the Knight Travails problem using Breadth-First Search (BFS) to find the shortest path",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SaleamlakH/knights-travails.git"
+  },
+  "license": "MIT",
+  "author": "Sale Habtamu <saleamlak.7h@gmail.com>",
+  "main": "src/knights-travails.js",
+  "scripts": {
+    "test": "jest",
+    "watch": "jest --watch",
+    "watchFile": "jest --watchAll",
+    "style": "prettier --write"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.0",
+    "jest": "^30.2.0",
+    "prettier": "3.8.1"
+  }
+}
